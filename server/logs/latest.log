@@ -1,0 +1,362 @@
+[13:54:42] [Server thread/INFO]: Starting minecraft server version 1.12.2
+[13:54:42] [Server thread/INFO]: Loading properties
+[13:54:42] [Server thread/INFO]: Default game type: SURVIVAL
+[13:54:42] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
+[13:54:42] [Server thread/INFO]: Debug logging is disabled
+[13:54:42] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[13:54:42] [Server thread/INFO]: Using 4 threads for Netty based IO
+[13:54:42] [Server thread/INFO]: Generating keypair
+[13:54:42] [Server thread/INFO]: Starting Minecraft server on *:25565
+[13:54:42] [Server thread/INFO]: Using epoll channel type
+[13:54:43] [Server thread/WARN]: Server permissions file permissions.yml is not valid YAML: while scanning a simple key
+ in 'reader', line 2, column 1:
+    Johnny true
+    ^
+could not find expected ':'
+ in 'reader', line 3, column 1:
+    
+    ^
+
+[13:54:43] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[13:54:43] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[13:54:43] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[13:54:43] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[13:54:43] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[13:54:43] [Server thread/INFO]: Preparing level "world"
+[13:54:43] [Server thread/INFO]: -------- World Settings For [world] --------
+[13:54:43] [Server thread/INFO]: Mob Spawn Range: 4
+[13:54:43] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Cane Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Melon Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Vine Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[13:54:43] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[13:54:43] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[13:54:43] [Server thread/INFO]: Random Lighting Updates: false
+[13:54:43] [Server thread/INFO]: Structure Info Saving: true
+[13:54:43] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[13:54:43] [Server thread/INFO]: Max TNT Explosions: 100
+[13:54:43] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[13:54:43] [Server thread/INFO]: View Distance: 5
+[13:54:43] [Server thread/INFO]: Item Despawn Rate: 6000
+[13:54:43] [Server thread/INFO]: Item Merge Radius: 2.5
+[13:54:43] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[13:54:43] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[13:54:43] [Server thread/INFO]: Experience Merge Radius: 3.0
+[13:54:43] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[13:54:43] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[13:54:43] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[13:54:43] [Server thread/INFO]: Mob Spawn Range: 4
+[13:54:43] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Cane Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Melon Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Vine Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[13:54:43] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[13:54:43] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[13:54:43] [Server thread/INFO]: Random Lighting Updates: false
+[13:54:43] [Server thread/INFO]: Structure Info Saving: true
+[13:54:43] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[13:54:43] [Server thread/INFO]: Max TNT Explosions: 100
+[13:54:43] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[13:54:43] [Server thread/INFO]: View Distance: 5
+[13:54:43] [Server thread/INFO]: Item Despawn Rate: 6000
+[13:54:43] [Server thread/INFO]: Item Merge Radius: 2.5
+[13:54:43] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[13:54:43] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[13:54:43] [Server thread/INFO]: Experience Merge Radius: 3.0
+[13:54:43] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[13:54:43] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[13:54:43] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[13:54:43] [Server thread/INFO]: Mob Spawn Range: 4
+[13:54:43] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Cane Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Melon Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Vine Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[13:54:43] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[13:54:43] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[13:54:43] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[13:54:43] [Server thread/INFO]: Random Lighting Updates: false
+[13:54:43] [Server thread/INFO]: Structure Info Saving: true
+[13:54:43] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[13:54:43] [Server thread/INFO]: Max TNT Explosions: 100
+[13:54:43] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[13:54:43] [Server thread/INFO]: View Distance: 5
+[13:54:43] [Server thread/INFO]: Item Despawn Rate: 6000
+[13:54:43] [Server thread/INFO]: Item Merge Radius: 2.5
+[13:54:43] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[13:54:43] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[13:54:43] [Server thread/INFO]: Experience Merge Radius: 3.0
+[13:54:43] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[13:54:43] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[13:54:43] [Server thread/INFO]: Preparing start region for level 0 (Seed: 7413131445597814904)
+[13:54:44] [Server thread/INFO]: Preparing spawn area: 18%
+[13:54:44] [Server thread/INFO]: Preparing start region for level 1 (Seed: 7413131445597814904)
+[13:54:45] [Server thread/INFO]: Preparing start region for level 2 (Seed: 7413131445597814904)
+[13:54:45] [Server thread/INFO]: Done (2.142s)! For help, type "help" or "?"
+[13:54:45] [Server thread/INFO]: Timings Reset
+[13:55:03] [User Authenticator #1/INFO]: UUID of player Johnny is b9c3edf8-ee31-377b-88e1-a7e8a754ad2e
+[13:55:04] [Server thread/INFO]: Johnny[/0:0:0:0:0:0:0:1%0:55414] logged in with entity id 69 at ([world]-44.530188095668485, 203.5, -311.30000001192093)
+[13:55:51] [User Authenticator #1/INFO]: UUID of player Yee is 34421493-658e-320d-8e51-8cae879ab614
+[13:55:51] [Server thread/INFO]: Yee[/0:0:0:0:0:0:0:1%0:51598] logged in with entity id 2450 at ([world]-20.645155408880964, 49.0, -369.3872833453652)
+[13:56:03] [User Authenticator #1/INFO]: UUID of player AntTheStealer is 381cf426-3162-3d7b-b9ed-6d9880edeac2
+[13:56:03] [Server thread/INFO]: AntTheStealer[/0:0:0:0:0:0:0:1%0:37678] logged in with entity id 2640 at ([world]-549.2569806564424, 72.0, -747.5880225137745)
+[13:56:11] [User Authenticator #1/INFO]: UUID of player Charile_Kirk is cbcd2e98-ccdb-3573-8f64-0b2a1f7a4e83
+[13:56:11] [Server thread/INFO]: Charile_Kirk[/0:0:0:0:0:0:0:1%0:43428] logged in with entity id 2726 at ([world]-679.2842484290578, 69.0, -928.7130096057525)
+[13:56:47] [User Authenticator #1/INFO]: UUID of player JoesSlave is 812058a5-da9c-3cc8-adc5-d35b4d62e5b2
+[13:56:47] [Server thread/INFO]: JoesSlave[/0:0:0:0:0:0:0:1%0:59280] logged in with entity id 2847 at ([world]44.567889229113085, 63.0, -200.3685627134116)
+[13:56:59] [Async Chat Thread - #0/INFO]: <Yee> guys johnny cheated
+[13:57:06] [Async Chat Thread - #0/INFO]: <AntTheStealer> we know
+[13:57:15] [Async Chat Thread - #0/INFO]: <Yee> im gonna jump him
+[13:57:22] [Async Chat Thread - #0/INFO]: <AntTheStealer> bet ill join
+[13:57:53] [Server thread/INFO]: Yee lost connection: Disconnected
+[13:57:53] [Server thread/INFO]: Yee left the game
+[13:58:52] [Server thread/INFO]: AntTheStealer lost connection: Disconnected
+[13:58:52] [Server thread/INFO]: AntTheStealer left the game
+[13:59:12] [Server thread/INFO]: Johnny lost connection: Disconnected
+[13:59:12] [Server thread/INFO]: Johnny left the game
+[14:00:24] [Server thread/INFO]: Charile_Kirk lost connection: Disconnected
+[14:00:24] [Server thread/INFO]: Charile_Kirk left the game
+[14:00:50] [Server thread/INFO]: JoesSlave lost connection: Disconnected
+[14:00:50] [Server thread/INFO]: JoesSlave left the game
+[14:07:55] [User Authenticator #2/INFO]: UUID of player Yee is 34421493-658e-320d-8e51-8cae879ab614
+[14:07:55] [Server thread/INFO]: Yee[/0:0:0:0:0:0:0:1%0:54008] logged in with entity id 4107 at ([world]43.68814246085618, 63.0, -198.11262232946)
+[14:08:25] [User Authenticator #2/INFO]: UUID of player Johnny is b9c3edf8-ee31-377b-88e1-a7e8a754ad2e
+[14:08:25] [Server thread/INFO]: Johnny[/0:0:0:0:0:0:0:1%0:39872] logged in with entity id 4136 at ([world]-18.02902429183022, 50.0, -369.4099689212542)
+[14:08:52] [Async Chat Thread - #1/INFO]: <Yee> sleep
+[14:09:45] [Server thread/INFO]: Yee lost connection: Disconnected
+[14:09:45] [Server thread/INFO]: Yee left the game
+[14:09:53] [Server thread/INFO]: Johnny lost connection: Disconnected
+[14:09:53] [Server thread/INFO]: Johnny left the game
+[14:10:09] [User Authenticator #3/INFO]: UUID of player JoesSlave is 812058a5-da9c-3cc8-adc5-d35b4d62e5b2
+[14:10:09] [Server thread/INFO]: JoesSlave[/0:0:0:0:0:0:0:1%0:46668] logged in with entity id 4287 at ([world]44.82705168744052, 63.0, -180.6586211222719)
+[14:10:19] [User Authenticator #3/INFO]: UUID of player Charile_Kirk is cbcd2e98-ccdb-3573-8f64-0b2a1f7a4e83
+[14:10:19] [Server thread/INFO]: Charile_Kirk[/0:0:0:0:0:0:0:1%0:59962] logged in with entity id 4328 at ([world]-668.0792192657312, 57.0, -1021.6999999880788)
+[14:10:50] [User Authenticator #3/INFO]: UUID of player TummyTickler is 01ec03a8-081b-3b23-bcf3-73c97d2cd906
+[14:10:50] [Server thread/INFO]: TummyTickler[/0:0:0:0:0:0:0:1%0:50812] logged in with entity id 5638 at ([world]-16.780855724054966, 49.0, -372.2803663705838)
+[14:11:03] [Async Chat Thread - #2/INFO]: <TummyTickler> wth happened in here
+[14:11:05] [User Authenticator #3/INFO]: UUID of player AntTheStealer is 381cf426-3162-3d7b-b9ed-6d9880edeac2
+[14:11:05] [Server thread/INFO]: AntTheStealer[/0:0:0:0:0:0:0:1%0:47832] logged in with entity id 6925 at ([world]-349.763941250185, 64.0, -577.6428497021539)
+[14:11:09] [Async Chat Thread - #2/INFO]: <AntTheStealer> whats good
+[14:11:46] [Async Chat Thread - #2/INFO]: <AntTheStealer> charile
+[14:11:50] [Async Chat Thread - #2/INFO]: <AntTheStealer> son im crine
+[14:12:09] [Async Chat Thread - #2/INFO]: <Charile_Kirk> why is there sliverfish stone blocks
+[14:12:18] [Async Chat Thread - #2/INFO]: <AntTheStealer> cuz ur in a mountain prolly
+[14:12:55] [User Authenticator #4/INFO]: UUID of player Johnny is b9c3edf8-ee31-377b-88e1-a7e8a754ad2e
+[14:12:55] [Server thread/INFO]: Johnny[/0:0:0:0:0:0:0:1%0:43262] logged in with entity id 8822 at ([world]-18.02902429183022, 50.0, -369.4099689212542)
+[14:13:16] [Server thread/INFO]: Johnny issued server command: /msg CharileKirk whats the coords
+[14:13:16] [Server thread/INFO]: [Johnny: Player 'CharileKirk' cannot be found]
+[14:13:23] [Async Chat Thread - #3/INFO]: <AntTheStealer> this hole is a deep as
+[14:13:28] [Server thread/INFO]: TummyTickler lost connection: Timed out
+[14:13:28] [Server thread/INFO]: TummyTickler left the game
+[14:13:39] [Server thread/INFO]: Johnny issued server command: /msg Charile_Kirk send me the coords through /msg
+[14:14:09] [User Authenticator #5/INFO]: UUID of player TummyTickler is 01ec03a8-081b-3b23-bcf3-73c97d2cd906
+[14:14:09] [Server thread/INFO]: TummyTickler[/0:0:0:0:0:0:0:1%0:54210] logged in with entity id 9155 at ([world]-20.280071110056017, 49.0, -370.2605615216971)
+[14:14:11] [Server thread/INFO]: Charile_Kirk issued server command: /msg Johnny -671 41 -1000
+[14:14:26] [Async Chat Thread - #4/INFO]: <AntTheStealer> on balls
+[14:14:26] [Async Chat Thread - #4/INFO]: <TummyTickler> Guys what do we do for the journal
+[14:14:35] [Async Chat Thread - #4/INFO]: <AntTheStealer> what journal
+[14:14:38] [Async Chat Thread - #4/INFO]: <Johnny> mayeb Day 1....
+[14:14:39] [Async Chat Thread - #4/INFO]: <Johnny> Day 2....
+[14:14:43] [User Authenticator #5/INFO]: UUID of player Yee is 34421493-658e-320d-8e51-8cae879ab614
+[14:14:43] [Server thread/INFO]: Yee[/0:0:0:0:0:0:0:1%0:60252] logged in with entity id 9219 at ([world]55.35262621213136, 73.5625, -186.06280345219932)
+[14:14:47] [Async Chat Thread - #4/INFO]: <AntTheStealer> wtf are you talking about
+[14:14:52] [Async Chat Thread - #4/INFO]: <TummyTickler> the car
+[14:14:54] [Async Chat Thread - #4/INFO]: <Johnny> car journal
+[14:14:56] [Async Chat Thread - #4/INFO]: <Yee> kirk ify
+[14:14:57] [Async Chat Thread - #4/INFO]: <AntTheStealer> ohhhh
+[14:15:06] [Async Chat Thread - #4/INFO]: <Yee> tony
+[14:15:06] [Async Chat Thread - #4/INFO]: <AntTheStealer> do it and get over with it
+[14:15:08] [Async Chat Thread - #4/INFO]: <AntTheStealer> what
+[14:15:12] [Async Chat Thread - #4/INFO]: <TummyTickler> bro
+[14:15:16] [Async Chat Thread - #4/INFO]: <AntTheStealer> ty
+[14:15:22] [Async Chat Thread - #4/INFO]: <TummyTickler> WHat does it need to say
+[14:15:29] [Async Chat Thread - #4/INFO]: <AntTheStealer> steps for creating ur car
+[14:15:40] [Async Chat Thread - #4/INFO]: <AntTheStealer> me when i lie
+[14:15:50] [Async Chat Thread - #4/INFO]: <TummyTickler> ok
+[14:15:52] [Async Chat Thread - #4/INFO]: <Yee> ethan e go look for diuamonds
+[14:15:55] [Async Chat Thread - #4/INFO]: <TummyTickler> jonny
+[14:16:05] [Server thread/INFO]: Johnny issued server command: /
+[14:16:05] [Server thread/INFO]: Johnny issued server command: /?
+[14:16:05] [Async Chat Thread - #4/INFO]: <TummyTickler> get to work
+[14:16:06] [Async Chat Thread - #4/INFO]: <Johnny> ?
+[14:16:18] [Async Chat Thread - #4/INFO]: <Johnny> I dont know what we did bro
+[14:16:33] [Async Chat Thread - #4/INFO]: <Yee> ethan e go look for diamonds
+[14:18:09] [Async Chat Thread - #5/INFO]: <Yee> johnny beg foir mercy
+[14:18:27] [Async Chat Thread - #5/INFO]: <Yee> beg for mercy
+[14:19:35] [Server thread/INFO]: TummyTickler lost connection: Timed out
+[14:19:35] [Server thread/INFO]: TummyTickler left the game
+[14:19:55] [Async Chat Thread - #6/INFO]: <Yee> than go look for diamonds
+[14:20:00] [Async Chat Thread - #6/INFO]: <JoesSlave> k
+[14:20:02] [Async Chat Thread - #6/INFO]: <Yee> ethan
+[14:20:11] [Async Chat Thread - #6/INFO]: <JoesSlave> what
+[14:20:32] [Server thread/INFO]: Johnny lost connection: Timed out
+[14:20:32] [Server thread/INFO]: Johnny left the game
+[14:20:57] [User Authenticator #6/INFO]: UUID of player Johnny is b9c3edf8-ee31-377b-88e1-a7e8a754ad2e
+[14:20:57] [Server thread/INFO]: Johnny[/0:0:0:0:0:0:0:1%0:50840] logged in with entity id 10804 at ([world]-44.69999998807907, 203.5, -311.30000001192093)
+[14:21:03] [Async Chat Thread - #6/INFO]: <AntTheStealer> no
+[14:21:08] [Async Chat Thread - #6/INFO]: <Johnny> no u
+[14:21:10] [Async Chat Thread - #6/INFO]: <AntTheStealer> johnny leave
+[14:21:13] [Async Chat Thread - #6/INFO]: <Johnny> y
+[14:21:18] [Async Chat Thread - #6/INFO]: <Yee> jhonny gay
+[14:21:21] [Async Chat Thread - #6/INFO]: <Johnny> no u
+[14:21:24] [Async Chat Thread - #6/INFO]: <AntTheStealer> cause i said so and rn ur being a bad boy
+[14:21:29] [Server thread/INFO]: Johnny issued server command: /me was smited by God
+[14:21:29] [Server thread/INFO]: * Johnny was smited by God
+[14:21:33] [Async Chat Thread - #6/INFO]: <Johnny> WHY
+[14:21:45] [Async Chat Thread - #6/INFO]: <Yee> johnny gay
+[14:21:53] [Async Chat Thread - #6/INFO]: <JoesSlave> u right
+[14:22:01] [Server thread/INFO]: AntTheStealer issued server command: /me was cast out by the local Native American tribe
+[14:22:01] [Server thread/INFO]: * AntTheStealer was cast out by the local Native American tribe
+[14:22:30] [Server thread/INFO]: AntTheStealer issued server command: /me was exiled to Zimbabwe
+[14:22:30] [Server thread/INFO]: * AntTheStealer was exiled to Zimbabwe
+[14:22:43] [User Authenticator #7/INFO]: UUID of player TummyTickler is 01ec03a8-081b-3b23-bcf3-73c97d2cd906
+[14:22:43] [Server thread/INFO]: TummyTickler[/0:0:0:0:0:0:0:1%0:42200] logged in with entity id 11197 at ([world]95.74202280542598, 11.0, -370.8376279966501)
+[14:22:47] [Async Chat Thread - #6/INFO]: <JoesSlave> sleep
+[14:22:51] [Async Chat Thread - #6/INFO]: <AntTheStealer> nah
+[14:23:11] [Async Chat Thread - #6/INFO]: <Charile_Kirk> SLEEP OR LEAVE
+[14:23:13] [Async Chat Thread - #6/INFO]: <AntTheStealer> no
+[14:23:27] [Server thread/INFO]: AntTheStealer lost connection: Disconnected
+[14:23:27] [Server thread/INFO]: AntTheStealer left the game
+[14:23:32] [Server thread/WARN]: Johnny was kicked due to keepalive timeout!
+[14:23:32] [Server thread/INFO]: Johnny lost connection: Timed out
+[14:23:32] [Server thread/INFO]: Johnny left the game
+[14:23:32] [Server thread/WARN]: handleDisconnection() called twice
+[14:23:36] [User Authenticator #7/INFO]: UUID of player AntTheStealer is 381cf426-3162-3d7b-b9ed-6d9880edeac2
+[14:23:36] [Server thread/INFO]: AntTheStealer[/0:0:0:0:0:0:0:1%0:38456] logged in with entity id 11515 at ([world]461.30000001192093, 64.0, 46.40443739235488)
+[14:23:39] [Server thread/INFO]: AntTheStealer lost connection: Disconnected
+[14:23:39] [Server thread/INFO]: AntTheStealer left the game
+[14:23:53] [User Authenticator #7/INFO]: UUID of player AntTheStealer is 381cf426-3162-3d7b-b9ed-6d9880edeac2
+[14:23:53] [Server thread/INFO]: AntTheStealer[/0:0:0:0:0:0:0:1%0:37960] logged in with entity id 11628 at ([world]461.30000001192093, 64.0, 46.40443739235488)
+[14:24:01] [User Authenticator #7/INFO]: UUID of player Johnny is b9c3edf8-ee31-377b-88e1-a7e8a754ad2e
+[14:24:01] [Server thread/INFO]: Johnny[/0:0:0:0:0:0:0:1%0:55124] logged in with entity id 11739 at ([world]-44.67230206885354, 203.5, -311.3033348170575)
+[14:24:09] [Async Chat Thread - #6/INFO]: <AntTheStealer> yall didnt sleep
+[14:24:33] [Async Chat Thread - #6/INFO]: <AntTheStealer> nah
+[14:24:41] [Async Chat Thread - #6/INFO]: <AntTheStealer> johnny his words were and i quote
+[14:25:02] [Async Chat Thread - #6/INFO]: <AntTheStealer> "ill steel from him and run to ur base send cords"
+[14:25:06] [Async Chat Thread - #6/INFO]: <Johnny> steel
+[14:25:10] [Server thread/INFO]: Yee issued server command: /give Yee minecraft:Diamond
+[14:25:14] [Async Chat Thread - #6/INFO]: <AntTheStealer> masons words not me
+[14:25:32] [Async Chat Thread - #6/INFO]: <TummyTickler> Him=Joe
+[14:25:43] [Async Chat Thread - #6/INFO]: <AntTheStealer> nah
+[14:25:55] [Async Chat Thread - #6/INFO]: <TummyTickler> yah
+[14:26:04] [Async Chat Thread - #6/INFO]: <AntTheStealer> can we slep
+[14:26:22] [Async Chat Thread - #6/INFO]: <AntTheStealer> plz
+[14:26:24] [Async Chat Thread - #6/INFO]: <AntTheStealer> sleep
+[14:26:27] [Async Chat Thread - #6/INFO]: <AntTheStealer> dangit
+[14:26:36] [Server thread/INFO]: Yee lost connection: Disconnected
+[14:26:36] [Server thread/INFO]: Yee left the game
+[14:26:40] [Async Chat Thread - #6/INFO]: <AntTheStealer> mason johnnys trapping u
+[14:26:42] [User Authenticator #8/INFO]: UUID of player Yee is 34421493-658e-320d-8e51-8cae879ab614
+[14:26:42] [Server thread/INFO]: Yee[/0:0:0:0:0:0:0:1%0:57512] logged in with entity id 12235 at ([world]5.277340719520867, 12.0, -300.3160120310115)
+[14:26:42] [Async Chat Thread - #6/INFO]: <JoesSlave> sleep
+[14:26:48] [Async Chat Thread - #6/INFO]: <AntTheStealer> sleep or leave
+[14:26:52] [Async Chat Thread - #6/INFO]: <AntTheStealer> woah
+[14:26:54] [Server thread/INFO]: Yee lost connection: Disconnected
+[14:26:54] [Server thread/INFO]: Yee left the game
+[14:26:54] [Async Chat Thread - #6/INFO]: <JoesSlave> sleep or leave
+[14:26:57] [Async Chat Thread - #6/INFO]: <AntTheStealer> im screen cheating
+[14:26:57] [Async Chat Thread - #6/INFO]: <Charile_Kirk> fucking jew
+[14:26:58] [Async Chat Thread - #6/INFO]: <JoesSlave> sleep
+[14:27:03] [User Authenticator #8/INFO]: UUID of player Yee is 34421493-658e-320d-8e51-8cae879ab614
+[14:27:04] [Server thread/INFO]: Yee[/0:0:0:0:0:0:0:1%0:57202] logged in with entity id 12304 at ([world]8.0001102157308, 13.0, -304.38868137124274)
+[14:27:05] [Async Chat Thread - #6/INFO]: <AntTheStealer> bedwars ahhh defence
+[14:27:06] [Async Chat Thread - #6/INFO]: <JoesSlave> sleep!!!!
+[14:27:16] [Server thread/INFO]: Yee lost connection: Disconnected
+[14:27:16] [Server thread/INFO]: Yee left the game
+[14:27:17] [Async Chat Thread - #6/INFO]: <Charile_Kirk> i hate gyspies like you
+[14:27:22] [User Authenticator #8/INFO]: UUID of player Yee is 34421493-658e-320d-8e51-8cae879ab614
+[14:27:22] [Server thread/INFO]: Yee[/0:0:0:0:0:0:0:1%0:34622] logged in with entity id 12343 at ([world]11.069930790511641, 13.0, -304.574148073792)
+[14:27:29] [Async Chat Thread - #6/INFO]: <AntTheStealer> ijoaspjfdopwf[oadshpfpodishgfalwhjf;asdlfgpaprlhgasljhfaw;lfhasdlkjhfsadkl;jfas;kldfjsadgv;alsnvl;sdaj;dsljfsakldl;fasdl;nds;lvnsf;lvsa;ldhflew;hfposdahvl;sdjflsdakvjs;lkjvdnv;adslnvsanvsadlvn;sdlnvsal;vnlds;knclskad;jfndsl;jvfal;nvs;ladnvdslkvnfjnvjf;aldn
+[14:28:11] [Async Chat Thread - #6/INFO]: <AntTheStealer> reconsider life
+[14:28:30] [Async Chat Thread - #6/INFO]: <AntTheStealer> server lag goes crazy
+[14:29:12] [Server thread/INFO]: TummyTickler was slain by Johnny
+[14:29:46] [Server thread/INFO]: TummyTickler was slain by Johnny
+[14:29:57] [Server thread/INFO]: AntTheStealer issued server command: /me was slain by Johnny
+[14:29:57] [Server thread/INFO]: * AntTheStealer was slain by Johnny
+[14:31:17] [Server thread/INFO]: Johnny fell from a high place
+[14:31:22] [Async Chat Thread - #7/INFO]: <Yee> lol
+[14:31:57] [Server thread/INFO]: TummyTickler was slain by Enderman
+[14:32:11] [Async Chat Thread - #7/INFO]: <AntTheStealer> big black men own u
+[14:32:11] [Async Chat Thread - #7/INFO]: <Yee> NEXT PERSON TO DIE IS GAY
+[14:32:26] [Server thread/INFO]: AntTheStealer issued server command: /me was smote by God
+[14:32:26] [Server thread/INFO]: * AntTheStealer was smote by God
+[14:34:48] [Async Chat Thread - #8/INFO]: <AntTheStealer> 6 7
+[14:35:09] [Async Chat Thread - #8/INFO]: <AntTheStealer> i skin babies
+[14:35:14] [Async Chat Thread - #8/INFO]: <Johnny> i eat babies
+[14:35:19] [Async Chat Thread - #8/INFO]: <Charile_Kirk> epstien ahh
+[14:35:24] [Async Chat Thread - #8/INFO]: <AntTheStealer> i eat the baby's skin
+[14:35:31] [Server thread/INFO]: Johnny issued server command: /me was smitten by TummyTickler
+[14:35:31] [Server thread/INFO]: * Johnny was smitten by TummyTickler
+[14:35:34] [Async Chat Thread - #8/INFO]: <AntTheStealer> not where im from
+[14:35:54] [Async Chat Thread - #8/INFO]: <JoesSlave> joe new room done
+[14:36:12] [Async Chat Thread - #8/INFO]: <AntTheStealer> im not fully jew. im jew-ish
+[14:36:17] [Async Chat Thread - #8/INFO]: <TummyTickler> *TummyTickler was hawktuah'd by Johnny
+[14:36:18] [Async Chat Thread - #8/INFO]: <Johnny> ur gayish
+[14:36:33] [Server thread/INFO]: Johnny issued server command: /me was laid by TummyTickler
+[14:36:33] [Server thread/INFO]: * Johnny was laid by TummyTickler
+[14:36:45] [Server thread/INFO]: AntTheStealer issued server command: /me was hawked till I tuah'd on Johnny
+[14:36:45] [Server thread/INFO]: * AntTheStealer was hawked till I tuah'd on Johnny
+[14:36:45] [Server thread/INFO]: Yee issued server command: /kill Johnny
+[14:37:08] [Server thread/INFO]: AntTheStealer issued server command: /me was slain by the gayness of TummyTickler
+[14:37:08] [Server thread/INFO]: * AntTheStealer was slain by the gayness of TummyTickler
+[14:37:10] [Server thread/INFO]: Johnny issued server command: /msg TummyTickler do /me (messege)
+[14:37:34] [Server thread/INFO]: TummyTickler issued server command: /me (message) im gay
+[14:37:34] [Server thread/INFO]: * TummyTickler (message) im gay
+[14:37:35] [Server thread/INFO]: Johnny issued server command: /me was given head by TummyTickler
+[14:37:35] [Server thread/INFO]: * Johnny was given head by TummyTickler
+[14:38:10] [Server thread/INFO]: AntTheStealer issued server command: /me was exported from the save file
+[14:38:10] [Server thread/INFO]: * AntTheStealer was exported from the save file
+[14:38:10] [Server thread/INFO]: Johnny issued server command: /me gave AntTheStealer a little hawk tuah
+[14:38:10] [Server thread/INFO]: * Johnny gave AntTheStealer a little hawk tuah
+[14:38:12] [Server thread/INFO]: TummyTickler issued server command: /Johnny is gay
+[14:38:16] [Async Chat Thread - #9/INFO]: <AntTheStealer> like a good boy
+[14:38:39] [Server thread/INFO]: TummyTickler issued server command: /me was railed in the butthole by AntTheSteeler
+[14:38:39] [Server thread/INFO]: * TummyTickler was railed in the butthole by AntTheSteeler
+[14:38:44] [Async Chat Thread - #9/INFO]: <AntTheStealer> you bet
+[14:38:47] [Server thread/INFO]: Johnny issued server command: /me was slain by The Multiverse Gay Exterminators
+[14:38:47] [Server thread/INFO]: * Johnny was slain by The Multiverse Gay Exterminators
+[14:38:52] [Async Chat Thread - #9/INFO]: <Johnny> IM NOT GAY
+[14:39:00] [Async Chat Thread - #9/INFO]: <AntTheStealer> for 10 dollars i would do a lot
+[14:39:29] [Server thread/INFO]: TummyTickler issued server command: /me was cumming all over Lindsey Eisenminger
+[14:39:29] [Server thread/INFO]: * TummyTickler was cumming all over Lindsey Eisenminger
+[14:39:53] [Server thread/INFO]: Johnny issued server command: /me busted all over Sheryl Steffen
+[14:39:53] [Server thread/INFO]: * Johnny busted all over Sheryl Steffen
+[14:40:00] [Server thread/INFO]: AntTheStealer issued server command: /me chose to quit lifew
+[14:40:00] [Server thread/INFO]: * AntTheStealer chose to quit lifew
+[14:40:29] [Server thread/INFO]: TummyTickler issued server command: /me gets Jenny's cervical mucus
+[14:40:29] [Server thread/INFO]: * TummyTickler gets Jenny's cervical mucus
+[14:40:31] [Async Chat Thread - #10/INFO]: <AntTheStealer> fag is short for Fuck All Guys
+[14:41:02] [Server thread/INFO]: Charile_Kirk lost connection: Disconnected
+[14:41:02] [Server thread/INFO]: Charile_Kirk left the game
+[14:41:03] [Server thread/INFO]: Johnny issued server command: /me impregnated Melinda Strehle
+[14:41:03] [Server thread/INFO]: * Johnny impregnated Melinda Strehle
+[14:41:03] [Server thread/INFO]: Yee lost connection: Disconnected
+[14:41:03] [Server thread/INFO]: Yee left the game
+[14:41:05] [Async Chat Thread - #10/INFO]: <TummyTickler> Jonny's mom is bad
+[14:41:06] [Server thread/INFO]: AntTheStealer lost connection: Disconnected
+[14:41:06] [Server thread/INFO]: AntTheStealer left the game
+[14:41:06] [Server thread/INFO]: JoesSlave lost connection: Disconnected
+[14:41:06] [Server thread/INFO]: JoesSlave left the game
+[14:41:08] [Server thread/INFO]: Johnny lost connection: Disconnected
+[14:41:08] [Server thread/INFO]: Johnny left the game
+[14:41:11] [Server thread/INFO]: TummyTickler lost connection: Disconnected
+[14:41:11] [Server thread/INFO]: TummyTickler left the game
